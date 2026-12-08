@@ -14,7 +14,7 @@
 * **Portable & Zero-Clutter:** Stores settings and preview dimensions in a human-readable `.ini` file (UTF-8 without BOM) alongside the executable, keeping user comments intact.
 
 ### Download & Installation
-Grab the latest portable archive from the **[Releases](https://github.com)** page:
+Grab the latest portable archive from the **[Releases](https://github.com/Arkady23/md.notepad/releases)** page:
 * **`md.notepad-v0.0.0.0-win-x64-portable.zip`** — Standalone portable build. Extract it to any folder and run `md.notepad.exe`—no installer or administrator rights required.
 * To associate `.md` files with the editor or create a Start Menu shortcut, use the **Settings** menu inside the app.
 
@@ -37,7 +37,7 @@ Grab the latest portable archive from the **[Releases](https://github.com)** pag
 * **Портативность:** сохранение настроек в читаемом `.ini`-файле (UTF-8 без BOM) рядом с исполняемым файлом.
 
 ### Скачивание и установка
-Готовая портативная сборка доступна в разделе **[Releases](https://github.com)**:
+Готовая портативная сборка доступна в разделе **[Releases](https://github.com/Arkady23/md.notepad/releases)**:
 * **`md.notepad-v0.0.0.0-win-x64-portable.zip`** — автономный портативный архив. Распакуйте в любую удобную папку и запустите `md.notepad.exe` — установка и права администратора не требуются.
 * Привязать файлы `.md` и добавить ярлык в меню «Пуск» можно прямо из пункта меню **Настройки** внутри программы.
 
