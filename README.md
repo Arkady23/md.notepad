@@ -1,4 +1,4 @@
-# md.notepad
+# md.Notepad
 
 [Русская версия ниже ↓](#mdnotepad-ru)
 
@@ -14,11 +14,11 @@
 * **Portable & Zero-Clutter:** Stores settings and preview dimensions in a human-readable `.ini` file (UTF-8 without BOM) alongside the executable, keeping user comments intact.
 
 ### Download & Installation
-Grab the latest release from the **[Releases](https://github.com)** page:
-* **`md.notepad-v0.0.0.0-win-x64.msi`** — Per-user Windows installer (`%LocalAppData%\Programs\md.notepad`, no admin rights required, registers `.md` file association and Start Menu shortcut).
-* **`md.notepad-v0.0.0.0-win-x64-portable.zip`** — Standalone portable archive (extract and run).
+Grab the latest portable archive from the **[Releases](https://github.com)** page:
+* **`md.notepad-v0.0.0.0-win-x64-portable.zip`** — Standalone portable build. Extract it to any folder and run `md.notepad.exe`—no installer or administrator rights required.
+* To associate `.md` files with the editor or create a Start Menu shortcut, use the **Settings** menu inside the app.
 
-> **Requirements:** Windows 10/11 (x64), [.NET 10 Desktop Runtime](https://microsoft.com), and Microsoft Edge WebView2 Runtime (pre-installed on Windows 10/11).
+> **Requirements:** Windows 10/11 (x64), [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/).
 
 ---
 
@@ -37,9 +37,11 @@ Grab the latest release from the **[Releases](https://github.com)** page:
 * **Портативность:** сохранение настроек в читаемом `.ini`-файле (UTF-8 без BOM) рядом с исполняемым файлом.
 
 ### Скачивание и установка
-Готовые сборки доступны в разделе **[Releases](https://github.com)**:
-* **`md.notepad-v0.0.0.0-win-x64.msi`** — установщик для текущего пользователя (`%LocalAppData%\Programs\md.notepad`, без прав администратора, с регистрацией ассоциации `.md` и ярлыком в меню «Пуск»).
-* **`md.notepad-v0.0.0.0-win-x64-portable.zip`** — портативная версия в архиве.
+Готовая портативная сборка доступна в разделе **[Releases](https://github.com)**:
+* **`md.notepad-v0.0.0.0-win-x64-portable.zip`** — автономный портативный архив. Распакуйте в любую удобную папку и запустите `md.notepad.exe` — установка и права администратора не требуются.
+* Привязать файлы `.md` и добавить ярлык в меню «Пуск» можно прямо из пункта меню **Настройки** внутри программы.
+
+> **Требования:** Windows 10/11 (x64), [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/).
 
 ---
 
