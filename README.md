@@ -2,7 +2,7 @@
 
 [Русская версия ниже ↓](#mdnotepad-ru)
 
-**md.notepad** is a lightweight, fast Markdown viewer and editor for Windows built with **.NET 10**, **Markdig**, and **Microsoft Edge WebView2**.
+**md.Notepad** is a lightweight, fast Markdown viewer and editor for Windows built with **.NET 10**, **Markdig**, and **Microsoft Edge WebView2**.
 
 ### Key Features
 * **Live Picture-in-Picture Preview & Full-Screen View (`Ctrl+T`):** Edit Markdown with a resizable, scaled GitHub-style preview window pinned to the top-right corner (collapsible down to a compact corner square), or expand it to full screen (`1:1`) with a single shortcut.
@@ -25,9 +25,9 @@ Grab the latest portable archive from the **[Releases](https://github.com/Arkady
 ---
 
 <a name="mdnotepad-ru"></a>
-## md.notepad (RU)
+## md.Notepad (RU)
 
-**md.notepad** — лёгкий и быстрый просмотрщик и редактор Markdown для Windows на базе **.NET 10**, **Markdig** и **Microsoft Edge WebView2**.
+**md.Notepad** — лёгкий и быстрый просмотрщик и редактор Markdown для Windows на базе **.NET 10**, **Markdig** и **Microsoft Edge WebView2**.
 
 ### Основные возможности
 * **Живой предпросмотр и полный экран (`Ctrl+T`):** масштабируемое окно предпросмотра GitHub в правом верхнем углу (с возможностью свернуть до компактного квадрата) и мгновенный переход к режиму `1:1`.
