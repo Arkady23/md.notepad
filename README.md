@@ -17,7 +17,7 @@
 
 ### Download & Installation
 Grab the latest portable archive from the **[Releases](https://github.com/Arkady23/md.notepad/releases)** page:
-* **`md.notepad-v0.0.1-win-x64-portable.zip`** — Standalone portable build. Extract it to any folder and run `md.notepad.exe`—no installer or administrator rights required.
+* **`md.notepad-v<version>-win-x64-portable.zip`** — Standalone portable build. Extract it to any folder and run `md.notepad.exe`—no installer or administrator rights required.
 * To associate `.md` files with the editor or create a Start Menu shortcut, use the **Settings** menu inside the app.
 
 > **Requirements:** Windows 10/11 (x64), [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/).
@@ -42,7 +42,7 @@ Grab the latest portable archive from the **[Releases](https://github.com/Arkady
 
 ### Скачивание и установка
 Готовая портативная сборка доступна в разделе **[Releases](https://github.com/Arkady23/md.notepad/releases)**:
-* **`md.notepad-v0.0.1-win-x64-portable.zip`** — автономный портативный архив. Распакуйте в любую удобную папку и запустите `md.notepad.exe` — установка и права администратора не требуются.
+* **`md.notepad-v<version>-win-x64-portable.zip`** — автономный портативный архив. Распакуйте в любую удобную папку и запустите `md.notepad.exe` — установка и права администратора не требуются.
 * Привязать файлы `.md` и добавить ярлык в меню «Пуск» можно прямо из пункта меню **Настройки** внутри программы.
 
 > **Требования:** Windows 10/11 (x64), [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/).
