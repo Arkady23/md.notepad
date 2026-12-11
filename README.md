@@ -1,5 +1,5 @@
 # md.Notepad
-|![2](docs/pic/photo_2026-12-11_13-55-53.jpg)|![2](docs/pic/photo_2026-12-11_13-55-53.jpg)|
+|![2](docs/pic/photo_2026-12-11_13-55-53.jpg)|![2](pic/photo_2026-12-11_13-55-57.jpg)|
 | :--- | :--- |
 |![2](docs/pic/photo_2026-12-11_13-48-32.jpg)|![1](docs/pic/photo_2026-12-11_13-25-24.jpg)|
 
