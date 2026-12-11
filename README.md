@@ -54,5 +54,6 @@ Grab the latest portable archive from the **[Releases](https://github.com/Arkady
 
 ### Changelog / История изменений
 
+* **v0.0.2.0** *(December 2026 / Декабрь 2026)* — Faster startup via parallel WebView2 initialization and ReadyToRun compilation, separate highlighting for blockquotes (`--mk-quote`), and inner element highlighting inside tables. / Ускорен запуск за счёт параллельной инициализации WebView2 и ReadyToRun-компиляции, добавлена отдельная подсветка цитат и вложенных элементов внутри таблиц.
 * **v0.0.1.0** *(December 2026 / Декабрь 2026)* — Added context-aware active Markdown block highlighting, smart dirty indicator (`●`) with full undo reset, and proper Windows DPI/font scaling. / Добавлена контекстная подсветка активного блока Markdown, индикатор изменений (`●`) со сбросом при полном откате по `Ctrl+Z` и масштабирование под настройки Windows.  
 * **v0.0.0.0** *(December 2026 / Декабрь 2026)* — Initial release: Markdown viewer & editor with live PiP preview, Chromium spellcheck, Light/Dark/Norton themes, and PDF export. / Первый релиз: просмотрщик и редактор Markdown с живым окном предпросмотра (PiP), проверкой орфографии Chromium, темами Светлая/Тёмная/Norton и экспортом в PDF.
