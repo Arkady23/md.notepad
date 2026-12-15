@@ -1,8 +1,8 @@
 # md.Notepad
 
-|![](docs/pic/photo_2026-12-11_13-55-53.jpg)|![](docs/pic/photo_2026-12-11_13-55-57.jpg)|
+|![](docs/img/photo_2026-12-11_13-55-53.jpg)|![](docs/img/photo_2026-12-11_13-55-57.jpg)|
 | --- | --- |
-|![](docs/pic/photo_2026-12-11_13-48-32.jpg)|![](docs/pic/photo_2026-12-11_13-25-24.jpg)|
+|![](docs/img/photo_2026-12-11_13-48-32.jpg)|![](docs/img/photo_2026-12-11_13-25-24.jpg)|
 
 [Русская версия ниже ↓](#mdnotepad-ru)
 
