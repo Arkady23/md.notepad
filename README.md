@@ -1,8 +1,8 @@
 # md.Notepad
 
-|![](docs/img/photo_2026-12-11_13-55-53.jpg)|![](docs/img/photo_2026-12-11_13-55-57.jpg)|
+|![](docs/pic/photo_2026-12-11_13-55-53.jpg)|![](docs/pic/photo_2026-12-11_13-55-57.jpg)|
 | --- | --- |
-|![](docs/img/photo_2026-12-11_13-48-32.jpg)|![](docs/img/photo_2026-12-11_13-25-24.jpg)|
+|![](docs/pic/photo_2026-12-11_13-48-32.jpg)|![](docs/pic/photo_2026-12-11_13-25-24.jpg)|
 
 [Русская версия ниже ↓](#mdnotepad-ru)
 
@@ -60,6 +60,7 @@ Grab the latest portable archive from the **[Releases](https://github.com/Arkady
 
 ### Changelog / История изменений
 
+* **v0.0.4.0** *(December 2026 / Декабрь 2026)* — The folder can now be changed using the `img=` parameter in the `.ini` file. / Теперь папку можно изменить параметром `img=` в `.ini`.
 * **v0.0.3.0** *(December 2026 / Декабрь 2026)* — Clipboard screenshot paste (`Ctrl+V`) to `docs/img/`, automatic split view above `50%`, custom CSS themes (`md.notepad.css`), improved `PgDn`/`PgUp` and `Ctrl+Home` navigation, `F5` reload lock, and unified theme colors across print and dialogs. / Вставка скриншотов из буфера (`Ctrl+V`) в `docs/img/`, автоматический сплит-режим свыше `50%`, настраиваемая тема (`md.notepad.css`), улучшенная навигация `PgDn`/`PgUp` и `Ctrl+Home`, блокировка `F5` и единая палитра цветов для печати и диалогов.
 * **v0.0.2.0** *(December 2026 / Декабрь 2026)* — Faster startup via parallel WebView2 initialization and ReadyToRun compilation, separate highlighting for blockquotes (`--mk-quote`), and inner element highlighting inside tables. / Ускорен запуск за счёт параллельной инициализации WebView2 и ReadyToRun-компиляции, добавлена отдельная подсветка цитат и вложенных элементов внутри таблиц.
 * **v0.0.1.1** *(December 2026 / Декабрь 2026)* — Added context-aware active Markdown block highlighting, smart dirty indicator (`●`) with full undo reset, and proper Windows DPI/font scaling. / Добавлена контекстная подсветка активного блока Markdown, индикатор изменений (`●`) со сбросом при полном откате по `Ctrl+Z` и масштабирование под настройки Windows.  
